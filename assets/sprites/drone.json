@@ -1,0 +1,45 @@
+{
+    "frames": [
+        {
+            "filename": "drone1",
+            "frame": { "x": 1, "y": 1, "w": 300, "h": 200 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 300, "h": 200 },
+            "sourceSize": { "w": 300, "h": 200 }
+        },
+        {
+            "filename": "drone2",
+            "frame": { "x": 302, "y": 1, "w": 300, "h": 200 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 300, "h": 200 },
+            "sourceSize": { "w": 300, "h": 200 }
+        },
+        {
+            "filename": "drone3",
+            "frame": { "x": 603, "y": 1, "w": 300, "h": 200 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 300, "h": 200 },
+            "sourceSize": { "w": 300, "h": 200 }
+        },
+        {
+            "filename": "drone4",
+            "frame": { "x": 904, "y": 1, "w": 300, "h": 200 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 300, "h": 200 },
+            "sourceSize": { "w": 300, "h": 200 }
+        }
+    ],
+    "meta": {
+        "app": "https://www.codeandweb.com/texturepacker",
+        "version": "1.0",
+        "image": "drone.png",
+        "format": "RGBA8888",
+        "size": { "w": 1205, "h": 202 },
+        "scale": "1",
+        "smartupdate": "$TexturePacker:SmartUpdate:583daee694fbb40b9cba868727403f50:ef4f8c6059fbe5b9f4f881cd855e94df:f560fd4d737d2038c010f449481185da$"
+    }
+}

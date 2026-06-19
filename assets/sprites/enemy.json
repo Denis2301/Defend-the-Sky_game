@@ -1,0 +1,36 @@
+{"frames": [
+
+{
+	"filename": "enemy1",
+	"frame": {"x":1,"y":1,"w":300,"h":200},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":300,"h":200},
+	"sourceSize": {"w":300,"h":200}
+},
+{
+	"filename": "enemy2",
+	"frame": {"x":302,"y":1,"w":300,"h":200},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":300,"h":200},
+	"sourceSize": {"w":300,"h":200}
+},
+{
+	"filename": "enemy3",
+	"frame": {"x":603,"y":1,"w":300,"h":200},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":300,"h":200},
+	"sourceSize": {"w":300,"h":200}
+}],
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "enemy.png",
+	"format": "RGBA8888",
+	"size": {"w":904,"h":202},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:affe9f3a99b0adc6528b23958f4f6feb:9499c3010e41160318d6bc4af809b3a5:a99356c10d69482e9bee53d25c3d05e1$"
+}
+}

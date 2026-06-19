@@ -1,0 +1,37 @@
+{
+    "frames": [
+        {
+            "filename": "boom1",
+            "frame": { "x": 1, "y": 1, "w": 150, "h": 150 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 150, "h": 150 },
+            "sourceSize": { "w": 150, "h": 150 }
+        },
+        {
+            "filename": "boom2",
+            "frame": { "x": 152, "y": 1, "w": 150, "h": 150 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 150, "h": 150 },
+            "sourceSize": { "w": 150, "h": 150 }
+        },
+        {
+            "filename": "boom3",
+            "frame": { "x": 303, "y": 1, "w": 150, "h": 150 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 150, "h": 150 },
+            "sourceSize": { "w": 150, "h": 150 }
+        }
+    ],
+    "meta": {
+        "app": "https://www.codeandweb.com/texturepacker",
+        "version": "1.0",
+        "image": "boom.png",
+        "format": "RGBA8888",
+        "size": { "w": 454, "h": 152 },
+        "scale": "1",
+        "smartupdate": "$TexturePacker:SmartUpdate:3a757011d06d7f2dd202c2174fd4c61b:f46ecf664b6841b15a7124d348420047:e47eedbaad58bc4f340c3001c2dcf4d3$"
+    }
+}

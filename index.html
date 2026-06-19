@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Defend the Sky</title>
+        <style>
+            html,
+            body {
+                height: 100%;
+                width: 100%;
+                padding: 0;
+                margin: 0;
+                background-color: skyblue;
+            }
+            canvas {
+            }
+            @font-face {
+                font-family: "CurseCasual";
+                src: url("assets/fonts/CurseCasual.ttf");
+            }
+            .fontPreload {
+                font-family: "CurseCasual";
+                position: absolute;
+                left: -100%;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="fontPreload">.</div>
+        <script src="https://cdn.jsdelivr.net/npm/phaser@3/dist/phaser.js"></script>
+        <script src="assets/scripts/settings.js"></script>
+        <script src="assets/scripts/classes/LoadingBar.js"></script>
+        <script src="assets/scripts/prefabs/Boom.js"></script>
+        <script src="assets/scripts/prefabs/MovableObject.js"></script>
+        <script src="assets/scripts/prefabs/Enemy.js"></script>
+        <script src="assets/scripts/prefabs/Player.js"></script>
+        <script src="assets/scripts/prefabs/Enemies.js"></script>
+        <script src="assets/scripts/prefabs/Bullets.js"></script>
+        <script src="assets/scripts/prefabs/Bullet.js"></script>
+        <script src="assets/scripts/scene/GameScene.js"></script>
+        <script src="assets/scripts/scene/StartScene.js"></script>
+        <script src="assets/scripts/scene/PreloadScene.js"></script>
+        <script src="assets/scripts/scene/BootScene.js"></script>
+        <script src="assets/scripts/main.js"></script>
+    </body>
+</html>
