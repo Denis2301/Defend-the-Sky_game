@@ -32,14 +32,14 @@ class Player extends Enemy {
     }
     move() {
         this.body.setVelocity(0);
-        if (this.scene.cursors.left.isDown) {
+        if (this.scene.cursors.left.isDown || this.scene.mobile.left) {
             this.body.setVelocityX(-this.velocity);
-        } else if (this.scene.cursors.right.isDown) {
+        } else if (this.scene.cursors.right.isDown || this.scene.mobile.right) {
             this.body.setVelocityX(this.velocity);
         }
-        if (this.scene.cursors.up.isDown) {
+        if (this.scene.cursors.up.isDown || this.scene.mobile.up) {
             this.body.setVelocityY(-this.velocity);
-        } else if (this.scene.cursors.down.isDown) {
+        } else if (this.scene.cursors.down.isDown || this.scene.mobile.down) {
             this.body.setVelocityY(this.velocity);
         }
     }

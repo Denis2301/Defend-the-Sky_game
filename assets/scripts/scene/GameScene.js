@@ -28,14 +28,55 @@ class GameScene extends Phaser.Scene {
         this.score += 1;
         this.scoreText.setText("Score: " + this.score);
     }
+    updateMobileControl(pointer) {
+        if (pointer.wasTouch) {
+            const width = config.width;
+            const height = config.height;
+
+            this.mobile.left = false;
+            this.mobile.right = false;
+            this.mobile.up = false;
+            this.mobile.down = false;
+
+            if (pointer.x < width * 0.25) {
+                this.mobile.left = true;
+            } else if (pointer.x > width * 0.75) {
+                this.mobile.right = true;
+            }
+
+            if (pointer.y < height * 0.25) {
+                this.mobile.up = true;
+            } else if (pointer.y > height * 0.75) {
+                this.mobile.down = true;
+            }
+        }
+    }
+    resetMobileControl() {
+        this.mobile.left = false;
+        this.mobile.right = false;
+        this.mobile.up = false;
+        this.mobile.down = false;
+    }
+    createMobileControls() {
+        this.mobile = {
+            left: false,
+            right: false,
+            up: false,
+            down: false,
+        };
+
+        this.input.on("pointerdown", this.updateMobileControl, this);
+        this.input.on("pointerup", this.resetMobileControl, this);
+        this.input.on("pointermove", this.updateMobileControl, this);
+    }
     create() {
         if (!this.sounds) {
             this.createSounds();
         }
         this.createBackground();
         this.createText();
+        this.createMobileControls();
         this.enemies = new Enemies(this);
-
         this.player = new Player(this);
         this.addOverlap();
         this.createCompleteEvents();
@@ -90,7 +131,7 @@ class GameScene extends Phaser.Scene {
             Boom.generate(this, player.x, player.y);
             this.sounds.boom.play();
         }
-        source.setAlive(false);
+        -source.setAlive(false);
         target.setAlive(false);
     }
     createCompleteEvents() {

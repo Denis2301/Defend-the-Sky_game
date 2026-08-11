@@ -10,11 +10,8 @@ class LoadingBar {
             x: config.width / 2 - 450 / 2,
             y: config.height / 2 - 26 / 2,
         };
-
         this.progressBox = this.scene.add.graphics();
-
         this.progressBar = this.scene.add.graphics();
-
         this.showProgressBox();
         this.setEvents();
     }
@@ -23,8 +20,7 @@ class LoadingBar {
         this.scene.load.on("fileprogress", this.onFileProgress, this);
         this.scene.load.on("complete", this.onLoadComplete, this);
     }
-    onFileProgress(file) {
-    }
+    onFileProgress(file) {}
     onLoadComplete() {
         this.progressBox.destroy();
         this.progressBar.destroy();
